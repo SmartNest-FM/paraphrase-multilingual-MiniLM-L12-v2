@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.code-workspace
+.env
+.env.*
+caches/
+cache/
